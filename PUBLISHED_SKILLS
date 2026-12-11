@@ -1,7 +1,6 @@
 # Public-owned skill sources linked through the private runtime hub.
 # One approved public package per line; not an export of private workflows.
 dev-research
-fable-prep
 harry-dry-copywriting
 question-map
 model-handoff

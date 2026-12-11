@@ -8,7 +8,6 @@ A small public collection of portable agent workflows. This repository is the au
 |---|---|
 | dev-research | Build a grounded technical research prompt, with Library, Architecture and Debug modes |
 | model-handoff | Prepare an evidence-backed specialist handoff with facts, inferences, decisions and verification |
-| fable-prep | Compatibility alias for model-handoff in Architecture mode; requires model-handoff |
 | harry-dry-copywriting | Apply Harry Dry's three tests to persuasive copy |
 | question-map | Design or audit a landing page around the visitor's questions |
 
@@ -16,7 +15,7 @@ A small public collection of portable agent workflows. This repository is the au
 
 Copy the complete desired package directory into the skill directory supported by your agent, preserving bundled references. For example, `model-handoff/` can be installed as `~/.claude/skills/model-handoff/` or `~/.codex/skills/model-handoff/`.
 
-Install **both `fable-prep` and `model-handoff` as siblings** when using the alias; a single isolated fable-prep folder cannot resolve its dependency. The packages use Markdown instructions; tool availability, invocation flags and model behavior vary by harness. Connection and resource checks on Saad's Mac do not establish behavior on every external setup.
+The packages use Markdown instructions; tool availability, invocation flags and model behavior vary by harness. Connection and resource checks on Saad's Mac do not establish behavior on every external setup.
 
 ## Maintenance
 
